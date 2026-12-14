@@ -7,3 +7,12 @@ Spiderman es un superheroe.....
 
 - Doctor Octopus
 - Green Goblin
+
+
+## Familiares
+
+- Mary Jane
+
+## Peliculas
+
+- Spidernab: No way home
