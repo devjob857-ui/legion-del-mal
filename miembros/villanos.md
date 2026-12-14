@@ -6,6 +6,9 @@
 4. Joker
 5. Harley Quinn
 6. Darkseid
+7. Bane
+8. Dos Caras
+9. Flash Reverso
 
 # Notas
 
