@@ -29,6 +29,19 @@ on:
           - 🟡Media
           - 🔴Alta
           - ⚠️Crítica
+          
+      cows_character:
+        description: 'Caracter de la vaca'
+        required: false
+        default: 'eyes'
+        type: choice
+        options:
+          - eyes
+          - tux
+          - dragon
+          - ghostbusters
+          - bunny
+          - turkey
 
 
 jobs:
@@ -49,7 +62,7 @@ jobs:
           echo ""
           echo "Fecha: $(date -u + %d-%m-%Y %H:%M:%S - %H:%M:%S UTC)"
           echo "-----Meensaje de la legion-----"
-          cowsay -f eyes "${{ inputs.mensaje }}"
+          cowsay -f ${{ inputs.cows_character }} "${{ inputs.mensaje }}"
           echo ""
           echo "Prioridad: ${{ inputs.prioridad }}"
 
