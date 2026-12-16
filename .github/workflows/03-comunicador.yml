@@ -15,6 +15,22 @@ on:
           - Loki
           - Sauron
 
+      mensaje:
+        description: 'Mensaje para el consejo'
+        required: true
+        default: 'La mision fue un exito'
+
+      prioridad:
+        description: 'Nivel de prioridad'
+        required: true
+        type: choice
+        options:
+          - 🟢Baja
+          - 🟡Media
+          - 🔴Alta
+          - ⚠️Crítica
+
+
 jobs:
   transmitir_mensaje:
     runs-on: ubuntu-latest
