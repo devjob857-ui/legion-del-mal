@@ -16,3 +16,7 @@ Spiderman es un superheroe.....
 ## Peliculas
 
 - Spidernab: No way home
+
+## Estrategia recomendada
+
+... 
